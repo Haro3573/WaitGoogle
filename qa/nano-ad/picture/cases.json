@@ -1,0 +1,429 @@
+[
+ {
+  "id": "p00",
+  "file": "p00.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "The Dominican\nShrine of St Jude",
+  "must": [
+   [
+    "emblem",
+    "logo",
+    "symbol",
+    "icon",
+    "crest"
+   ],
+   [
+    "red"
+   ]
+  ]
+ },
+ {
+  "id": "p02",
+  "file": "p02.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "PMC\u00ae\nprodigy\nBRING\nTHE STUDIO\nHOME",
+  "must": [
+   [
+    "speaker",
+    "audio",
+    "woofer",
+    "driver"
+   ]
+  ]
+ },
+ {
+  "id": "p03",
+  "file": "p03.jpg",
+  "dimensions": "(300, 600)",
+  "datasetText": "\u0395\u03a4\u039f\u039d\nThe Shirt Specialist\nSince 1928\nDISCOVER NOW",
+  "must": [
+   [
+    "man",
+    "person",
+    "model"
+   ],
+   [
+    "suit",
+    "blazer",
+    "jacket"
+   ],
+   [
+    "sunglasses",
+    "glasses"
+   ]
+  ]
+ },
+ {
+  "id": "p04",
+  "file": "p04.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "TIMELESS\nGIFTS\nSHOP NOW\nThe\nAZERAC\nHOUSE",
+  "must": [
+   [
+    "bar",
+    "cocktail",
+    "drink",
+    "glass",
+    "bottle",
+    "jigger",
+    "shaker"
+   ]
+  ]
+ },
+ {
+  "id": "p05",
+  "file": "p05.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "ASHLEY | TEMPUR-PEDIC\nshop now",
+  "must": [
+   [
+    "couple",
+    "two people",
+    "man and",
+    "woman and",
+    "people"
+   ],
+   [
+    "bed"
+   ]
+  ]
+ },
+ {
+  "id": "p06",
+  "file": "p06.jpg",
+  "dimensions": "(970, 250)",
+  "datasetText": "Serve\nBanggood\nLEGFEES",
+  "must": [
+   [
+    "cap",
+    "hat"
+   ],
+   [
+    "shoe",
+    "boot",
+    "footwear"
+   ]
+  ]
+ },
+ {
+  "id": "p09",
+  "file": "p09.jpg",
+  "dimensions": "(300, 600)",
+  "datasetText": "tv+\nFOUNDATION\nNEW SEASON\nLearn More",
+  "must": [
+   [
+    "people",
+    "characters",
+    "group",
+    "cast",
+    "figures",
+    "men",
+    "women"
+   ]
+  ]
+ },
+ {
+  "id": "p10",
+  "file": "p10.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "Free Press\nManitoba\nGOLF\nGUIDE 2023\nRead now",
+  "must": [
+   [
+    "golf"
+   ]
+  ]
+ },
+ {
+  "id": "p11",
+  "file": "p11.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "LAMPS PLUS\nLet\nyourself\nshine.\nSHOP NOW",
+  "must": [
+   [
+    "woman",
+    "person",
+    "girl"
+   ],
+   [
+    "lamp"
+   ]
+  ]
+ },
+ {
+  "id": "p13",
+  "file": "p13.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "June\nUP TO 50% OFF\nSHOP NOW",
+  "must": [
+   [
+    "dress"
+   ],
+   [
+    "black"
+   ]
+  ]
+ },
+ {
+  "id": "p15",
+  "file": "p15.jpg",
+  "dimensions": "(336, 280)",
+  "datasetText": "AIM\nAviation\nMaintenance\nTraining",
+  "must": [
+   [
+    "aircraft",
+    "airplane",
+    "plane",
+    "engine",
+    "propeller",
+    "aviation"
+   ],
+   [
+    "people",
+    "men",
+    "workers",
+    "technicians",
+    "mechanics",
+    "person"
+   ]
+  ]
+ },
+ {
+  "id": "p16",
+  "file": "p16.jpg",
+  "dimensions": "(970, 250)",
+  "datasetText": "ttn:\nCOTOSEN\nup to\n50%\nOFF\nSHOP NOW >>",
+  "must": [
+   [
+    "shirt",
+    "polo",
+    "shorts",
+    "clothing",
+    "apparel"
+   ]
+  ]
+ },
+ {
+  "id": "p17",
+  "file": "p17.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "BANANA REPUBLIC\nA VOYAGE\nof WONDER\nSHOP NOW",
+  "must": [
+   [
+    "people",
+    "group",
+    "men",
+    "women",
+    "models"
+   ],
+   [
+    "plane",
+    "aircraft",
+    "airplane",
+    "propeller"
+   ]
+  ]
+ },
+ {
+  "id": "p20",
+  "file": "p20.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "#FlattenThe Curve",
+  "must": [
+   [
+    "hand",
+    "washing"
+   ],
+   [
+    "soap",
+    "faucet",
+    "tap",
+    "sink",
+    "water"
+   ]
+  ]
+ },
+ {
+  "id": "p21",
+  "file": "p21.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "HERO\nWARS\nYOU HAVE ONLY\n2 MOVES\nTRY",
+  "must": [
+   [
+    "pipe",
+    "tube",
+    "puzzle",
+    "game"
+   ]
+  ]
+ },
+ {
+  "id": "p22",
+  "file": "p22.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "Searching for a new job?\n888888I\nDBGD",
+  "must": [
+   [
+    "laptop",
+    "keyboard",
+    "computer"
+   ],
+   [
+    "hand",
+    "typing"
+   ]
+  ]
+ },
+ {
+  "id": "p23",
+  "file": "p23.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "NEBULA\nWHO'S MY SOULMATE?\nSTART TEST",
+  "must": [
+   [
+    "hand",
+    "illustration",
+    "drawing",
+    "card"
+   ]
+  ]
+ },
+ {
+  "id": "p25",
+  "file": "p25.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "NHLSHOP.COM\nAF Fanatics Experience\nX<\nSHOP NOW",
+  "must": [
+   [
+    "jersey",
+    "hoodie",
+    "shirt",
+    "apparel"
+   ],
+   [
+    "penguin"
+   ]
+  ]
+ },
+ {
+  "id": "p27",
+  "file": "p27.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "PLAY NOW\nELSWORD\nMAKE A SPLASH\nWITH ELSWORD",
+  "must": [
+   [
+    "anime",
+    "cartoon",
+    "character",
+    "illustrat"
+   ]
+  ]
+ },
+ {
+  "id": "p33",
+  "file": "p33.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "564 G\n.COM\nTACOM\nTACOMA4G.COM",
+  "must": [
+   [
+    "truck",
+    "pickup",
+    "vehicle",
+    "tacoma"
+   ]
+  ]
+ },
+ {
+  "id": "p34",
+  "file": "p34.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "ChmpsDiet.com\nFREE\nRECIPES\nOPEN",
+  "must": [
+   [
+    "fruit",
+    "vegetable",
+    "produce"
+   ]
+  ]
+ },
+ {
+  "id": "p36",
+  "file": "p36.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "Probiotics in a\nbrownie instead\nof a pill!\nBelliWelli",
+  "must": [
+   [
+    "brownie",
+    "bar",
+    "snack",
+    "chocolate"
+   ]
+  ]
+ },
+ {
+  "id": "p39",
+  "file": "p39.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "His Divorce Makes History.",
+  "must": [
+   [
+    "man"
+   ],
+   [
+    "woman"
+   ]
+  ]
+ },
+ {
+  "id": "p43",
+  "file": "p43.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "Tina is short on time.",
+  "must": [
+   [
+    "car",
+    "vehicle"
+   ],
+   [
+    "women",
+    "woman",
+    "people",
+    "friends"
+   ]
+  ]
+ },
+ {
+  "id": "p45",
+  "file": "p45.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "5\nTRY\nHERO\nWARS",
+  "must": [
+   [
+    "game",
+    "map",
+    "skull",
+    "warrior",
+    "character",
+    "fantasy"
+   ]
+  ]
+ },
+ {
+  "id": "p47",
+  "file": "p47.jpg",
+  "dimensions": "(300, 250)",
+  "datasetText": "When it comes to\nlogistics positions",
+  "must": [
+   [
+    "woman",
+    "person",
+    "worker"
+   ],
+   [
+    "box",
+    "package",
+    "gift",
+    "tape"
+   ]
+  ]
+ }
+]

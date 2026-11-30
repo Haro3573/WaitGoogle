@@ -1,0 +1,25 @@
+{
+  "name": "adi-extension",
+  "version": "0.2.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "Ad'I: turns the Google ad you click into a conversation with Gemini (Gemini Nano on the device, Cloud Gemini via Firebase AI Logic).",
+  "devDependencies": {
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "dependencies": {
+    "@firebase/ai": "3.1.0",
+    "@firebase/app": "0.16.7",
+    "@firebase/app-check": "0.13.2"
+  }
+}

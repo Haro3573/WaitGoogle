@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env*
+!.env.example
+
+.playwright-cli/
+archive/qa/image-handoff/.local/
+
+# Real third-party ad creatives used in the Nano QA stay local (other companies' ads and trademarks);
+# only the fictional Tide Buds sample is published. See qa/nano-ad/images/README.md.
+qa/nano-ad/images/*.jpg
+!qa/nano-ad/images/tide-demo.jpg

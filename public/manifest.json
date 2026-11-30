@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Ad'I",
+  "version": "0.2.1",
+  "description": "Analyzes the Google ad you click: reads its picture and text on your device, then lets you ask Gemini about it.",
+  "minimum_chrome_version": "139",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "scripting",
+    "activeTab",
+    "webNavigation",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://firebasevertexai.googleapis.com/*",
+    "https://firebaseappcheck.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "options_page": "settings.html",
+  "action": {
+    "default_title": "Ad'I",
+    "default_popup": "popup.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "optional_host_permissions": [
+    "<all_urls>"
+  ]
+}

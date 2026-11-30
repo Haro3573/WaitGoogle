@@ -1,0 +1,73 @@
+/* A chat side panel in the style of Gemini's: one thread, the clicked ad as context at the top, replies without
+   bubbles, your questions in rounded bubbles, and a pill composer at the bottom. Dark and light follow the system. */
+:root {
+  --bg: #1b1c1d; --surface: #282a2c; --surface-2: #333537; --text: #e3e3e3; --muted: #a9acaf; --line: #3c3f42;
+  --accent: #a8c7fa; --on-accent: #062e6f; --focus: #a8c7fa;
+  font: 15px/1.6 "Google Sans", "Google Sans Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text); background: var(--bg); color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #ffffff; --surface: #f0f4f9; --surface-2: #e9eef6; --text: #1f1f1f; --muted: #5e6368; --line: #dde3ea;
+    --accent: #0b57d0; --on-accent: #ffffff; --focus: #0b57d0; color-scheme: light; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 10px 14px; background: var(--bg); }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 500; font-size: 1rem; }
+.spark { display: inline-block; width: 22px; height: 22px; border-radius: 6px;
+  background: conic-gradient(from 200deg, #4c8df6, #9b72cb, #d96570, #4c8df6); }
+.spark.big { width: 36px; height: 36px; border-radius: 10px; }
+
+main { flex: 1; display: flex; flex-direction: column; gap: 18px; padding: 8px 16px 16px; max-width: 760px; width: 100%; margin: 0 auto; }
+h1 { font-weight: 400; font-size: clamp(1.6rem, 7vw, 2.1rem); line-height: 1.2; margin: 12px 0 8px;
+  background: linear-gradient(90deg, #4c8df6, #9b72cb 45%, #d96570); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.welcome p { color: var(--muted); margin: 0 0 14px; }
+.label { font-size: .8rem; font-weight: 500; color: var(--muted); margin: 0 0 6px; text-transform: none; }
+
+button { font: inherit; cursor: pointer; border: 0; }
+button:disabled { opacity: .55; cursor: wait; }
+.chips, .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.actions { justify-content: flex-end; margin-top: 10px; }
+.chip { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-size: .9rem; }
+.chip:hover { background: var(--surface-2); }
+.primary { background: var(--accent); color: var(--on-accent); border-radius: 999px; padding: 8px 16px; font-weight: 500; }
+
+/* The clicked ad, shown like an attached tab: a card at the top of the thread. */
+.ad-card { display: grid; gap: 10px; background: var(--surface); border-radius: 16px; padding: 12px; }
+.ad-card img { width: 100%; max-height: 200px; object-fit: contain; border-radius: 12px; background: #fff; }
+.ad-body p { margin: 0; color: var(--muted); }
+#ad-text, #ad-briefing { margin: 0; padding-left: 1.1rem; font-size: .9rem; }
+#ad-briefing { list-style: none; padding: 8px 10px; margin-top: 8px; background: var(--surface-2); border-radius: 10px; }
+#ad-page { display: block; margin-top: 2px; color: var(--muted); font-size: .8rem; overflow-wrap: anywhere; }
+#ad-site { display: block; margin-top: 6px; color: var(--muted); font-size: .85rem; }
+
+.approve { background: var(--surface); border-radius: 16px; padding: 12px; }
+.attach { display: flex; align-items: center; gap: 8px; font-size: .9rem; }
+.attach img { max-height: 40px; max-width: 100px; border-radius: 6px; }
+
+/* The thread: your messages in bubbles on the right, Gemini's replies as plain text with a mark. */
+#conversation { display: flex; flex-direction: column; gap: 14px; }
+.msg-user { align-self: flex-end; max-width: 85%; background: var(--surface-2); padding: 10px 14px; border-radius: 18px 18px 4px 18px;
+  white-space: pre-wrap; overflow-wrap: anywhere; }
+.msg-model { display: grid; grid-template-columns: 22px 1fr; gap: 10px; overflow-wrap: anywhere; }
+.msg-model .spark { margin-top: 3px; }
+.msg-model p, .msg-model ul, .msg-model ol { margin: 0 0 8px; }
+.msg-model ul, .msg-model ol { padding-left: 1.2rem; }
+
+.composer-wrap { position: sticky; bottom: 0; background: var(--bg); padding: 8px 16px 12px; max-width: 760px; width: 100%; margin: 0 auto; }
+#status { margin: 0 4px 6px; font-size: .8rem; color: var(--muted); min-height: 1.2em; }
+.composer { display: flex; align-items: flex-end; gap: 8px; background: var(--surface); border-radius: 28px; padding: 8px 8px 8px 18px; }
+.composer textarea { flex: 1; resize: none; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit;
+  min-height: 24px; max-height: 140px; padding: 6px 0; }
+.send { width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 1rem; }
+.toggle { display: flex; align-items: flex-start; gap: 8px; font-size: .85rem; color: var(--muted); margin-top: 12px; }
+
+.sending { margin-top: 8px; font-size: .85rem; color: var(--muted); }
+.sending pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 220px; overflow: auto; background: var(--surface-2); color: var(--text); padding: 8px; border-radius: 8px; font: .8rem/1.45 ui-monospace, monospace; }
+#diagnostics { margin-top: 8px; font-size: .75rem; color: var(--muted); }
+#diagnostics pre { white-space: pre-wrap; word-break: break-word; max-height: 240px; overflow: auto; background: var(--surface); padding: 8px; border-radius: 8px; }

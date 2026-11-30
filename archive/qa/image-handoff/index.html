@@ -1,0 +1,62 @@
+<!doctype html><meta charset="utf-8"><title>WaitGoogle blind extraction</title>
+<p>Run the synthetic fixtures or select a local copy of a real creative listed below.</p>
+<label>Cleer creative <input id="cleer-live" type="file" accept="image/*"></label>
+<label>Xiaomi creative <input id="xiaomi-live" type="file" accept="image/*"></label>
+<label>MONSTER creative <input id="monster-offer" type="file" accept="image/*"></label>
+<label>AeroClip creative <input id="aeroclip-photo" type="file" accept="image/*"></label>
+<label>Archived minivan frame <input id="archive-minivan" type="file" accept="image/*"></label>
+<label>Archived MSN frame <input id="archive-msn" type="file" accept="image/*"></label>
+<label>Archived CarPoint frame <input id="archive-carpoint" type="file" accept="image/*"></label>
+<label>Archived eDrive animation frame <input id="archive-edrive" type="file" accept="image/*"></label>
+<label>Shokz sponsored creative <input id="shokz-sponsored" type="file" accept="image/*"></label>
+<label>Exact video fixture JPEG <input id="exact-video" type="file" accept="image/jpeg"></label>
+<label>Exact canvas fixture JPEG <input id="exact-canvas" type="file" accept="image/jpeg"></label>
+<label>Dynasty live capture JPEG <input id="dynasty-live" type="file" accept="image/jpeg"></label>
+<label>Bluetooth Earphones live capture JPEG <input id="earphones-live" type="file" accept="image/jpeg"></label>
+<label>Sephora library JPEG <input id="atc-sephora" type="file" accept="image/jpeg"></label>
+<label>Uniqlo library JPEG <input id="atc-uniqlo" type="file" accept="image/jpeg"></label>
+<label>Coach library JPEG <input id="atc-coach" type="file" accept="image/jpeg"></label>
+<label>Lululemon library JPEG <input id="atc-lululemon" type="file" accept="image/jpeg"></label>
+<label>Kate Spade library JPEG <input id="atc-katespade" type="file" accept="image/jpeg"></label>
+<label>e.l.f. library JPEG <input id="atc-elf" type="file" accept="image/jpeg"></label>
+<label>Levi's sale JPEG <input id="h2-levi-sale" type="file" accept="image/jpeg"></label>
+<label>Levi's gift JPEG <input id="h2-levi-gift" type="file" accept="image/jpeg"></label>
+<label>Sunglass Hut JPEG <input id="h2-sunglasshut" type="file" accept="image/jpeg"></label>
+<label>MAC lipstick JPEG <input id="h3-mac-lipstick" type="file" accept="image/jpeg"></label>
+<label>MAC Studio Fix JPEG <input id="h3-mac-studiofix" type="file" accept="image/jpeg"></label>
+<label>h4-ulta-armani JPEG <input id="h4-ulta-armani" type="file" accept="image/jpeg"></label>
+<label>h4-clinique JPEG <input id="h4-clinique" type="file" accept="image/jpeg"></label>
+<label>h4-mk-tote JPEG <input id="h4-mk-tote" type="file" accept="image/jpeg"></label>
+<label>h4-mk-zebra JPEG <input id="h4-mk-zebra" type="file" accept="image/jpeg"></label>
+<label>h5-nyx JPEG <input id="h5-nyx" type="file" accept="image/jpeg"></label>
+<label>h5-mb-tryon JPEG <input id="h5-mb-tryon" type="file" accept="image/jpeg"></label>
+<label>h5-mb-eyeliner JPEG <input id="h5-mb-eyeliner" type="file" accept="image/jpeg"></label>
+<label>h5-mb-lash JPEG <input id="h5-mb-lash" type="file" accept="image/jpeg"></label>
+<label>h5-mb-mascara JPEG <input id="h5-mb-mascara" type="file" accept="image/jpeg"></label>
+<label>h5-mb-stix JPEG <input id="h5-mb-stix" type="file" accept="image/jpeg"></label>
+<label>h5-tb-official JPEG <input id="h5-tb-official" type="file" accept="image/jpeg"></label>
+<label>h5-tb-miller JPEG <input id="h5-tb-miller" type="file" accept="image/jpeg"></label>
+<label>h5-tb-forgetme JPEG <input id="h5-tb-forgetme" type="file" accept="image/jpeg"></label>
+<label>Extraction variant
+  <select id="variant">
+    <option value="full-image">Full image</option>
+    <option value="ranked-region">Full image with enlarged region</option>
+    <option value="text-location">Full image with text locations</option>
+    <option value="capture-jpeg">Exact capture JPEG</option>
+    <option value="in-photo-text">Exact capture JPEG with in-photo text hint</option>
+    <option value="schema">Exact capture JPEG, schema-constrained</option>
+    <option value="in-photo-schema">Exact capture JPEG, in-photo hint, schema-constrained</option>
+    <option value="role-schema">Exact capture JPEG, role-tagged text, schema-constrained</option>
+    <option value="text-loc-ocr">Text with locations, OCR checklist, product types</option>
+    <option value="text-type-loc">Printed text with locations plus product types</option>
+    <option value="text-type">Printed text plus product types only</option>
+    <option value="paddle-anchored">PaddleOCR text anchoring one Nano call</option>
+    <option value="ocr-visual">Tesseract OCR text, Nano roles and visuals</option>
+    <option value="role-visual">Role-tagged schema plus product colors and counts</option>
+    <option value="role-lowtemp">Role-tagged schema, temperature 0.2 / topK 3</option>
+    <option value="role-loc-palette">Role-tagged text with locations plus measured region colors</option>
+    <option value="link-label">Full image with clicked link label</option>
+  </select>
+</label>
+<button id="run">Extract held-out images</button><p role="status">Ready</p><a id="download" hidden download="waitgoogle-nano-results.json">Download Nano results</a><pre id="out"></pre>
+<script type="module" src="./extract.js"></script>

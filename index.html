@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ad'I</title>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="spark" aria-hidden="true"></span> Ad'I</div>
+    <button id="setup" class="chip">Set up local AI</button>
+  </header>
+  <main id="thread">
+    <section id="welcome" class="welcome">
+      <span class="spark big" aria-hidden="true"></span>
+      <h1>Hi, what did you click?</h1>
+      <p>Click a Google ad as usual. Ad'I reads it on this device, its picture and its text, and you can ask Gemini about it. Nothing goes to Gemini until you approve.</p>
+      <div class="chips"><button id="watch" class="chip">Read Google ads when I click them</button><button id="demo" class="chip">Open the sample ad</button></div>
+      <!-- WebMCP prototype (next step): hidden until a browser agent supports it. Remove `hidden` to show the switch. --><label class="toggle" hidden><input type="checkbox" id="webmcp"> Let Gemini in Chrome ask about the ad I clicked (WebMCP, experimental)</label>
+    </section>
+
+    <section class="context" aria-label="The ad you clicked">
+      <h2 class="label">The ad you clicked</h2>
+      <div class="ad-card">
+        <img id="ad-image" hidden alt="The clicked advertisement">
+        <div class="ad-body">
+          <p id="ad">Click a Google ad to begin.</p>
+          <ul id="ad-text" hidden></ul>
+          <ul id="ad-briefing" hidden></ul>
+          <small id="ad-site"></small>
+          <small id="ad-page" hidden></small>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="conversation-title">
+      <h2 id="conversation-title" class="sr-only">Gemini conversation</h2>
+      <div id="conversation" role="log" aria-live="polite"></div>
+      <form id="handoff" class="approve" hidden>
+        <p class="label">Gemini will receive the ad above</p>
+        <textarea id="outgoing" hidden></textarea>
+        <label id="attach-row" class="attach" hidden><input type="checkbox" id="send-image" checked> Send the ad image too <img id="send-image-preview" alt="The ad image that will be sent"></label>
+        <label id="page-row" class="attach" hidden><input type="checkbox" id="send-page" checked> Include the advertiser page's text about this ad</label>
+        <details class="sending"><summary>Exactly what Gemini will receive</summary><pre id="sending-text"></pre></details>
+        <div class="actions"><button type="button" id="cancel" class="chip">Cancel</button><button class="primary">Approve and start conversation</button></div>
+      </form>
+    </section>
+  </main>
+
+  <div class="composer-wrap">
+    <p id="status" role="status"></p>
+    <form id="follow-up" class="composer" hidden>
+      <label for="question" class="sr-only">Ask about the ad</label>
+      <textarea id="question" rows="1" maxlength="1500" required placeholder="Ask about the ad"></textarea>
+      <button class="send" aria-label="Send to Gemini">&#x27A4;</button>
+    </form>
+    <details id="diagnostics"><summary>Diagnostics</summary><pre id="trace"></pre><pre id="nano-trace"></pre></details>
+  </div>
+  <script type="module" src="/src/panel.js"></script>
+</body>
+</html>

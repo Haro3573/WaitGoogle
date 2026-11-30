@@ -1,0 +1,442 @@
+[
+ {
+  "id": "enterpro",
+  "image": "/qa/nano-ad/images/enterpro.jpg",
+  "landing": "enter.converge.ai",
+  "page": "https://enter.converge.ai/",
+  "frameText": [
+   {
+    "text": "Enter Pro: AI Website Builder",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Create full-stack Apps, Websites and AI agents with Enter Pro",
+    "role": "body copy",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Enter Pro",
+    "role": "brand or logo lettering",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: Enter Pro | Build apps, websites and AI agents\nDescribe what you want and Enter Pro builds it: full-stack apps, websites and AI agents.\nPlans: Free (3 projects), Pro $20/month (unlimited projects, custom domains), Team $40/user/month.\nStart building free. No credit card required."
+ },
+ {
+  "id": "antigravity",
+  "image": "/qa/nano-ad/images/antigravity.jpg",
+  "landing": "antigravity.google",
+  "page": "https://antigravity.google/",
+  "frameText": [
+   {
+    "text": "Download Google Antigravity",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Agents from plan to launch.",
+    "role": "body copy",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Google Antigravity",
+    "role": "brand or logo lettering",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: Google Antigravity\nAn agentic development platform: agents plan, write, test and ship code across your editor, terminal and browser.\nDownload for macOS, Windows and Linux. Free for individuals during preview.\nDocs \u00b7 Changelog \u00b7 Download"
+ },
+ {
+  "id": "shopify",
+  "image": "/qa/nano-ad/images/shopify.jpg",
+  "landing": "shopify.com",
+  "page": "https://www.shopify.com/",
+  "frameText": [],
+  "pageText": "Title: Shopify | Start selling online\nStart your business with Shopify. Build an online store, sell in person and grow with marketing tools.\nTry free for 3 days, then $1/month for 3 months on select plans.\nPlans: Basic $39/month, Grow $105/month, Advanced $399/month (billed monthly)."
+ },
+ {
+  "id": "startnow",
+  "image": "/qa/nano-ad/images/startnow.jpg",
+  "landing": "techblog.page",
+  "page": "https://techblog.page/",
+  "frameText": [
+   {
+    "text": "Start Now",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Start Now",
+    "role": "body copy",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "techblog.page",
+    "role": "brand or logo lettering",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: TechBlog\nContinue to your account. Click Start to install the TechBlog browser extension for quick access to tech news.\nBy installing you agree to change your default search provider.\nStart"
+ },
+ {
+  "id": "datingrise",
+  "image": "/qa/nano-ad/images/datingrise.jpg",
+  "landing": "datingrise.com",
+  "page": "https://datingrise.com/",
+  "frameText": [
+   {
+    "text": "Browse Flirty Mature Profiles",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Chat with singles who share your values. Love may begin with a message online",
+    "role": "body copy",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Datingrise",
+    "role": "brand or logo lettering",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Open",
+    "role": "call to action",
+    "size": 14,
+    "weight": 400,
+    "button": true,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: Datingrise | Meet mature singles\nCreate a free profile and browse singles near you. Messaging requires credits: 20 credits $9.99, 100 credits $39.99.\nNew members get 10 free credits. Profiles may include AI-generated images. 18+ only."
+ },
+ {
+  "id": "bestbuy-speck",
+  "image": "/qa/nano-ad/images/bestbuy-speck.jpg",
+  "landing": "bestbuy.com",
+  "page": "https://www.bestbuy.com/",
+  "frameText": [
+   {
+    "text": "-50%",
+    "role": "offer or terms",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Speck - SmartShell Case for Apple MacBook Neo 13\" -...",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: Speck SmartShell Case for Apple MacBook Neo 13\" - Clear | Best Buy\nWas $59.99, now $29.99 (Save $30). Deal ends 12/1.\nFree shipping on orders $35+. In stock for pickup today.\nRating 4.5 (212 reviews). Fits MacBook Neo 13-inch only."
+ },
+ {
+  "id": "bestbuy-sennheiser",
+  "image": "/qa/nano-ad/images/bestbuy-sennheiser.jpg",
+  "landing": "bestbuy.com",
+  "page": "https://www.bestbuy.com/",
+  "frameText": [
+   {
+    "text": "-40%",
+    "role": "offer or terms",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Sennheiser - MOMENT...",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: Sennheiser MOMENTUM 4 Wireless Noise Cancelling Headphones - Black | Best Buy\nWas $379.99, now $229.99 (Save $150). Deal ends 12/1.\n60-hour battery, adaptive noise cancellation. Free shipping. Rating 4.6 (1,034 reviews)."
+ },
+ {
+  "id": "geico-quote",
+  "image": "/qa/nano-ad/images/geico-quote.jpg",
+  "landing": "geico.com",
+  "page": "https://www.geico.com/",
+  "frameText": [
+   {
+    "text": "GEICO",
+    "role": "brand or logo lettering",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "We Have A Quote For You",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "We're ready to provide you with outstanding service & help you find a great rate.",
+    "role": "body copy",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Open",
+    "role": "call to action",
+    "size": 14,
+    "weight": 400,
+    "button": true,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: GEICO Insurance | Get a quote\nGet a car insurance quote in as little as 15 minutes. Drivers who switch save an average of $700 a year (national average, 2025 survey).\nEnter your ZIP code to start. Local agent: Brian Cary, Buffalo NY."
+ },
+ {
+  "id": "geico-banner",
+  "image": "/qa/nano-ad/images/geico-banner.jpg",
+  "landing": "geico.com",
+  "page": "https://www.geico.com/",
+  "frameText": [
+   {
+    "text": "Real Agents. Real Savings. Real Local.",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Craig Maitland Buffalo",
+    "role": "body copy",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: GEICO Local Office - Craig Maitland, Buffalo NY\nYour local GEICO agent for auto, home and renters insurance. Bundle and save.\nCall (716) 555-0134 or get a quote online. Open Mon-Fri 9-6, Sat 10-2."
+ },
+ {
+  "id": "doordash",
+  "image": "/qa/nano-ad/images/doordash.jpg",
+  "landing": "doordash.com",
+  "page": "https://www.doordash.com/",
+  "frameText": [
+   {
+    "text": "DOORDASH",
+    "role": "brand or logo lettering",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Earnings Deposited Daily",
+    "role": "headline",
+    "size": 30,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Demand is high in Buffalo. Earn money fast with the #1 food delivery app.",
+    "role": "body copy",
+    "size": 14,
+    "weight": 400,
+    "button": false,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   },
+   {
+    "text": "Sign Up",
+    "role": "call to action",
+    "size": 14,
+    "weight": 400,
+    "button": true,
+    "box": {
+     "x": 0.05,
+     "y": 0.1,
+     "width": 0.8,
+     "height": 0.1
+    }
+   }
+  ],
+  "pageText": "Title: Become a Dasher | DoorDash\nEarn on your schedule delivering food in Buffalo. Get paid daily with Fast Pay ($1.99 per transfer) or weekly for free.\nRequirements: 18+, car, scooter or bike, driver's license, background check.\nSign up in minutes."
+ }
+]

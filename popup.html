@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ad'I</title>
+  <style>
+    /* Same look as the side panel (src/panel.css): Gemini-style card, dark and light follow the system. */
+    :root {
+      --bg: #1b1c1d; --surface: #282a2c; --surface-2: #333537; --text: #e3e3e3; --muted: #a9acaf; --line: #3c3f42;
+      --accent: #a8c7fa; --on-accent: #062e6f; --focus: #a8c7fa;
+      font: 14px/1.5 "Google Sans", "Google Sans Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--text); background: var(--bg); color-scheme: dark;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #ffffff; --surface: #f0f4f9; --surface-2: #e9eef6; --text: #1f1f1f; --muted: #5e6368; --line: #dde3ea;
+        --accent: #0b57d0; --on-accent: #ffffff; --focus: #0b57d0; color-scheme: light; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; width: 360px; background: var(--bg); }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+    header { display: flex; align-items: center; gap: 8px; padding: 12px 14px 4px; font-weight: 500; font-size: 1rem; }
+    .spark { display: inline-block; width: 22px; height: 22px; border-radius: 6px;
+      background: conic-gradient(from 200deg, #4c8df6, #9b72cb, #d96570, #4c8df6); }
+    main { padding: 10px 14px 14px; display: grid; gap: 10px; }
+    #empty { margin: 4px 0; color: var(--muted); }
+    .card { display: grid; gap: 8px; background: var(--surface); border-radius: 16px; padding: 10px; }
+    .label { font-size: .75rem; font-weight: 500; color: var(--muted); margin: 0; }
+    img { width: 100%; max-height: 220px; object-fit: contain; border-radius: 12px; background: #fff; }
+    ul { margin: 0; padding-left: 18px; font-size: .9rem; }
+    li { overflow-wrap: anywhere; }
+    #picture { margin: 0; padding: 8px 10px; background: var(--surface-2); border-radius: 10px; font-size: .9rem; }
+    #site, #note, #sends { color: var(--muted); font-size: .8rem; }
+    button { font: inherit; font-weight: 500; padding: 9px 16px; border-radius: 999px; border: 0; cursor: pointer;
+      background: var(--accent); color: var(--on-accent); }
+    button:disabled { background: var(--surface-2); color: var(--muted); cursor: progress; }
+  </style>
+</head>
+<body>
+  <header><span class="spark" aria-hidden="true"></span> Ad'I</header>
+  <main>
+    <p id="empty">Click a Google ad. Ad'I reads it on this device.</p>
+    <div class="card" id="card" hidden>
+      <p class="label">The ad you clicked</p>
+      <img id="image" hidden alt="The ad you clicked">
+      <ul id="text" hidden></ul>
+      <p id="picture" hidden></p>
+      <small id="site"></small>
+      <small id="note"></small>
+    </div>
+    <button id="open">Ask Gemini about this ad</button>
+    <small id="sends" hidden>Sends this ad (its text, the picture description, the site and the image) and the advertiser page's text about it to Gemini. To check or change that first, open the panel with the toolbar icon instead.</small>
+  </main>
+  <script type="module" src="/src/popup.js"></script>
+</body>
+</html>
