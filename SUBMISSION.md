@@ -53,7 +53,7 @@ Display ads are built to be glanced at, not understood: "up to 40%", "No fees*",
 ## Evaluation
 
 - **Capture suite:** 25 scripted cases in a real Chromium with the extension loaded: Google ad slots, AdSense, parallel tracking, a saved real Google Ads frame, non-Google ads in Google slots, blank canvases, layered banners, third-party trackers, background Nano, the popup, the one-click send per window, and the page link. All pass, and no cloud request happens before approval.
-- **Nano picture QA:** 26 picture-first ads from the AdImageNet dataset, run through the extension's own path with real Gemini Nano. It answered 25, named the main subject in all 25, and had at least one wrong detail in 8 (for example "holding" sunglasses that are worn, a misread brand). Once warm it took 2.5–4.7 s per ad (median 3.7 s). Results: [qa/nano-ad/picture/RESULTS.md](qa/nano-ad/picture/RESULTS.md).
+- **Nano picture QA:** 26 picture-first ads from the AdImageNet dataset, run through the extension's own path with real Gemini Nano. It answered 25, named the main subject in all 25, and had at least one wrong detail in 8 (for example "holding" sunglasses that are worn, a misread brand). Once warm it took 2.5–4.7 s per ad (median 3.7 s). Results: [qa/nano-ad/picture/RESULTS.md](https://github.com/Haro3573/WaitGoogle/blob/public-release/qa/nano-ad/picture/RESULTS.md).
 - **Live tests in Chrome** on Time and Date, Yahoo and EnglishClub:
   - text ads captured exactly in about 1 s;
   - animated Schwab and iRobot banners captured whole;
@@ -62,7 +62,7 @@ Display ads are built to be glanced at, not understood: "up to 40%", "No fees*",
   - Gemini's first reply separated ad facts from page facts and invented no prices.
 - **Final quality pass:** a live stress test and a separate code review found issues that were fixed before submission, including Gemini's ignored instructions, a two-window race, out-of-order captures and incomplete disclosure. Not yet tested live: three ads within ten seconds and offline behaviour after the last fixes.
 
-[Project status and full log](PROJECT_CONTEXT.md)
+[Project status and full log](https://github.com/Haro3573/WaitGoogle/blob/public-release/PROJECT_CONTEXT.md)
 
 ## What's next
 
@@ -74,4 +74,16 @@ Display ads are built to be glanced at, not understood: "up to 40%", "No fees*",
 
 ## Demo
 
-See [DEMO.md](DEMO.md) for the 2:30 script: click an ad, the card pops up with Nano's picture line, one-click Ask Gemini, a follow-up, and "exactly what Gemini will receive".
+See [DEMO.md](https://github.com/Haro3573/WaitGoogle/blob/public-release/DEMO.md) for the 2:30 script: click an ad, the card pops up with Nano's picture line, one-click Ask Gemini, a follow-up, and "exactly what Gemini will receive".
+
+## Built with
+
+Chrome Extensions (Manifest V3: webNavigation, scripting, side panel, offscreen documents), Gemini Nano (Chrome's built-in AI), Firebase AI Logic (hybrid inference), Gemini API, Firebase App Check, JavaScript, Vite, Playwright.
+
+## Try it
+
+- **Code:** https://github.com/Haro3573/WaitGoogle
+- **Extension ZIP:** https://github.com/Haro3573/WaitGoogle/releases/latest (unzip, then `chrome://extensions` → Developer mode → Load unpacked).
+- **Gemini Nano** needs desktop Chrome with the on-device model available (Chrome's hardware and disk requirements apply). Without it, Ad'I still captures the ad and Gemini still answers; only the picture line is skipped.
+- **Cloud Gemini** is protected by Firebase App Check. To use the prebuilt ZIP, judges can ask us for a debug token (enter it on Ad'I's Options page), or build from source with their own Firebase project (see the README).
+- **No live Google ad handy?** Open Ad'I → **Open the sample ad** and click it; the whole flow works the same.
