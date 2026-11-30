@@ -16,7 +16,7 @@ Display ads are built to be glanced at, not understood: "up to 40%", "No fees*",
 2. **Click a Google ad as usual.** Ad'I recognises the click from the navigation it starts (Google's click tracker or Google Ads auto-tagging such as `gclid` and `gad_source`) and reads the ad frame right after the click, even when the advertiser's tab is already in front:
    - the ad's **exact text**, each line labelled by its role (headline, body copy, offer or terms, brand, call to action);
    - the ad's **picture**: animated banners are rebuilt from all their visible layers as they looked at the click, and blank frames are rejected;
-   - the **advertiser's site**: never a click tracker. When the link names only trackers (for example PubMatic), the site comes from the page the click lands on.
+   - the **advertiser's site**: never a click tracker. When the link names only trackers (another ad server's), the site comes from the page the click lands on.
 
    Only ads bought through Google's ad platforms count; other networks' ads are left alone.
 3. **A card pops up with the ad.** The toolbar popup opens by itself in that window with the ad's picture and text. **Gemini Nano reads the picture on the device** and adds one line, *what the picture shows*, in the background. Text-only ads skip this step.
@@ -54,10 +54,10 @@ Display ads are built to be glanced at, not understood: "up to 40%", "No fees*",
 
 - **Capture suite:** 25 scripted cases in a real Chromium with the extension loaded: Google ad slots, AdSense, parallel tracking, a saved real Google Ads frame, non-Google ads in Google slots, blank canvases, layered banners, third-party trackers, background Nano, the popup, the one-click send per window, and the page link. All pass, and no cloud request happens before approval.
 - **Nano picture QA:** 26 picture-first ads from the AdImageNet dataset, run through the extension's own path with real Gemini Nano. It answered 25, named the main subject in all 25, and had at least one wrong detail in 8 (for example "holding" sunglasses that are worn, a misread brand). Once warm it took 2.5–4.7 s per ad (median 3.7 s). Results: [qa/nano-ad/picture/RESULTS.md](https://github.com/Haro3573/WaitGoogle/blob/public-release/qa/nano-ad/picture/RESULTS.md).
-- **Live tests in Chrome** on Time and Date, Yahoo and EnglishClub:
+- **Live tests in Chrome** on real news and reference sites:
   - text ads captured exactly in about 1 s;
-  - animated Schwab and iRobot banners captured whole;
-  - iRobot's PubMatic click resolved to irobot.com;
+  - animated finance and home-electronics banners captured whole;
+  - a click routed through a third-party ad server resolved to the advertiser's own site;
   - the popup opened by itself, and one-click Ask Gemini sent in the right window;
   - Gemini's first reply separated ad facts from page facts and invented no prices.
 - **Final quality pass:** a live stress test and a separate code review found issues that were fixed before submission, including Gemini's ignored instructions, a two-window race, out-of-order captures and incomplete disclosure. Not yet tested live: three ads within ten seconds and offline behaviour after the last fixes.
@@ -67,7 +67,7 @@ Display ads are built to be glanced at, not understood: "up to 40%", "No fees*",
 ## What's next
 
 - **Measure engagement:** how often people keep talking, and click through to the offer, with and without Ad'I's start.
-- **Ad memory:** keep the ads you click, so Gemini can compare them later ("the Sennheiser deal you clicked ends tonight").
+- **Ad memory:** keep the ads you click, so Gemini can compare them later ("the headphone deal you clicked ends tonight").
 - **Ad'I as a WebMCP tool for Gemini in Chrome:** a prototype tool, `adi_clicked_ad`, is in the code but switched off in this build. Google has announced WebMCP support in Gemini in Chrome (origin trial from Chrome 149); the tool's isolation needs redesigning first.
 - **A hosted MCP connector** for the Gemini app's "Connect to an MCP server" setting.
 - **Other ad networks:** the analysis works on any ad; detection currently covers Google's ad platforms.
