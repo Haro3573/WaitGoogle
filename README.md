@@ -8,6 +8,8 @@ For the current status, design decisions and test log, see [Project context](PRO
 
 ## Install
 
+**Quickest:** download `adi-chrome.zip` from the [latest release](https://github.com/Haro3573/WaitGoogle/releases/latest), extract it, and choose **Load unpacked** in `chrome://extensions` with Developer mode on. The cloud conversation in that build needs an App Check debug token for its Firebase project; to use your own project, build from source:
+
 Build from source with Node.js 24.12 or newer:
 
 1. Run `npm ci`.
