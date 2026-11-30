@@ -103,6 +103,9 @@ async function pageSource() {
     try {
       const address = new URL(tab?.url || '');
       const host = address.hostname.replace(/^www\./i, '');
+      // Only a page on the ad's own site counts: another tab from an earlier ad click must never stand in for it.
+      const site = String(offer.ad?.landing || '').toLowerCase().replace(/^www\./, '');
+      if (site && ![host, address.host.replace(/^www\./i, '')].some(h => h === site || h.endsWith('.' + site) || site.endsWith('.' + h))) continue;
       if (host && address.host !== publisher && !/(?:^|\.)(?:doubleclick\.net|googleadservices\.com|googlesyndication\.com|google\.com|pubmatic\.com)$|^(?:click|clk|track|trk|redirect)\d*\./i.test(host)) return { url: tab.url, tabId: id };
     } catch {}
   }
